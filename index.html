@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oman National Day Celebration</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+            color: #333;
+        }
+
+        /* Header Section */
+        .header {
+            background-color: white;
+            padding: 25px 20px;
+            border-bottom: 5px solid #DB161B; /* Oman Red */
+        }
+
+        .flag-icon {
+            width: 80px;
+            height: auto;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        .header h1 {
+            color: #00843D; /* Oman Green */
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        /* Main Content Container */
+        .main-content {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .description {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #444;
+        }
+
+        /* Gallery Section - Two Columns */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .gallery-item {
+            width: 45%;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 2px solid #eee;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .caption {
+            font-size: 0.95em;
+            color: #666;
+            line-height: 1.5;
+            margin: 0;
+            padding: 0 5px;
+        }
+
+        /* Button Style */
+        .celebrate-btn {
+            background-color: #00843D; /* Oman Green */
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .celebrate-btn:hover {
+            background-color: #006b31;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <img src="oman-flag.jpg" alt="Flag of Oman" class="flag-icon">
+        <h1>Happy 56th National Day, Oman!</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <p class="description">
+            Oman celebrates its <strong>56th National Day</strong> with immense pride and joy. 
+            The country is illuminated with fireworks, grand parades, and cultural events honoring our rich heritage.
+        </p>
+        
+        <!-- Images with Captions -->
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="fireworks.png" alt="Fireworks Display over Muscat">
+                <p class="caption">Spectacular fireworks light up the night sky over Muscat, symbolizing hope and prosperity.</p>
+            </div>
+            
+            <div class="gallery-item">
+                <img src="parade.jpg" alt="Royal Army Parade">
+                <p class="caption">The Royal Army of Oman showcases unity and strength during the annual National Day military parade.</p>
+            </div>
+        </div>
+
+        <!-- Interactive Button -->
+        <button class="celebrate-btn" onclick="showMessage()">Show Celebration Message 🇴🇲</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Oman National Day Website | Made with Pride</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            alert("Long Live Oman! 🇴🇲✨\nWishing you a happy and prosperous National Day!");
+        }
+    </script>
+
+</body>
+</html>
